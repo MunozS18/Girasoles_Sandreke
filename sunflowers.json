@@ -1,0 +1,385 @@
+
+{
+	"canvas": {
+		"width": 900,
+		"height": 700,
+		"bg_from": "#000000",
+		"bg_to": "#000000"
+	},
+	"center": {
+		"x": 0,
+		"y": -50,
+		"radius": 36,
+		"color": "#8B5A2B"
+	},
+	"animation": {
+		"frame_rate": 30,
+		"petal_interval": 0.04,
+		"grow_duration": 1.4,
+		"use_golden": true,
+		"n_petals": 48,
+		"style": "romantic"
+	},
+	"petals": [
+		{
+			"id": 1,
+			"angle": 0,
+			"length": 120,
+			"width": 28,
+			"color": "#FFC107",
+			"shade": 0.0,
+			"grow_steps": 12,
+			"delay": 0.0
+		},
+		{
+			"id": 2,
+			"angle": 10,
+			"length": 118,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 0.04,
+			"grow_steps": 12,
+			"delay": 0.05
+		},
+		{
+			"id": 3,
+			"angle": 20,
+			"length": 122,
+			"width": 28,
+			"color": "#FFD54F",
+			"shade": 0.08,
+			"grow_steps": 12,
+			"delay": 0.1
+		},
+		{
+			"id": 4,
+			"angle": 30,
+			"length": 116,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.12,
+			"grow_steps": 12,
+			"delay": 0.15
+		},
+		{
+			"id": 5,
+			"angle": 40,
+			"length": 120,
+			"width": 27,
+			"color": "#FFB300",
+			"shade": 0.16,
+			"grow_steps": 12,
+			"delay": 0.2
+		},
+		{
+			"id": 6,
+			"angle": 50,
+			"length": 119,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.20,
+			"grow_steps": 12,
+			"delay": 0.25
+		},
+		{
+			"id": 7,
+			"angle": 60,
+			"length": 121,
+			"width": 28,
+			"color": "#FFC107",
+			"shade": 0.24,
+			"grow_steps": 12,
+			"delay": 0.3
+		},
+		{
+			"id": 8,
+			"angle": 70,
+			"length": 117,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 0.28,
+			"grow_steps": 12,
+			"delay": 0.35
+		},
+		{
+			"id": 9,
+			"angle": 80,
+			"length": 120,
+			"width": 27,
+			"color": "#FFD54F",
+			"shade": 0.32,
+			"grow_steps": 12,
+			"delay": 0.4
+		},
+		{
+			"id": 10,
+			"angle": 90,
+			"length": 118,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.36,
+			"grow_steps": 12,
+			"delay": 0.45
+		},
+		{
+			"id": 11,
+			"angle": 100,
+			"length": 122,
+			"width": 28,
+			"color": "#FFB300",
+			"shade": 0.40,
+			"grow_steps": 12,
+			"delay": 0.5
+		},
+		{
+			"id": 12,
+			"angle": 110,
+			"length": 116,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.44,
+			"grow_steps": 12,
+			"delay": 0.55
+		},
+		{
+			"id": 13,
+			"angle": 120,
+			"length": 120,
+			"width": 27,
+			"color": "#FFC107",
+			"shade": 0.48,
+			"grow_steps": 12,
+			"delay": 0.6
+		},
+		{
+			"id": 14,
+			"angle": 130,
+			"length": 119,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 0.52,
+			"grow_steps": 12,
+			"delay": 0.65
+		},
+		{
+			"id": 15,
+			"angle": 140,
+			"length": 121,
+			"width": 28,
+			"color": "#FFD54F",
+			"shade": 0.56,
+			"grow_steps": 12,
+			"delay": 0.7
+		},
+		{
+			"id": 16,
+			"angle": 150,
+			"length": 117,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.60,
+			"grow_steps": 12,
+			"delay": 0.75
+		},
+		{
+			"id": 17,
+			"angle": 160,
+			"length": 120,
+			"width": 27,
+			"color": "#FFB300",
+			"shade": 0.64,
+			"grow_steps": 12,
+			"delay": 0.8
+		},
+		{
+			"id": 18,
+			"angle": 170,
+			"length": 118,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.68,
+			"grow_steps": 12,
+			"delay": 0.85
+		},
+		{
+			"id": 19,
+			"angle": 180,
+			"length": 122,
+			"width": 28,
+			"color": "#FFC107",
+			"shade": 0.72,
+			"grow_steps": 12,
+			"delay": 0.9
+		},
+		{
+			"id": 20,
+			"angle": 190,
+			"length": 116,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 0.76,
+			"grow_steps": 12,
+			"delay": 0.95
+		},
+		{
+			"id": 21,
+			"angle": 200,
+			"length": 120,
+			"width": 27,
+			"color": "#FFD54F",
+			"shade": 0.80,
+			"grow_steps": 12,
+			"delay": 1.0
+		},
+		{
+			"id": 22,
+			"angle": 210,
+			"length": 119,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.84,
+			"grow_steps": 12,
+			"delay": 1.05
+		},
+		{
+			"id": 23,
+			"angle": 220,
+			"length": 121,
+			"width": 28,
+			"color": "#FFB300",
+			"shade": 0.88,
+			"grow_steps": 12,
+			"delay": 1.1
+		},
+		{
+			"id": 24,
+			"angle": 230,
+			"length": 117,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.92,
+			"grow_steps": 12,
+			"delay": 1.15
+		},
+		{
+			"id": 25,
+			"angle": 240,
+			"length": 120,
+			"width": 27,
+			"color": "#FFC107",
+			"shade": 0.96,
+			"grow_steps": 12,
+			"delay": 1.2
+		},
+		{
+			"id": 26,
+			"angle": 250,
+			"length": 118,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 1.0,
+			"grow_steps": 12,
+			"delay": 1.25
+		},
+		{
+			"id": 27,
+			"angle": 260,
+			"length": 122,
+			"width": 28,
+			"color": "#FFD54F",
+			"shade": 0.04,
+			"grow_steps": 12,
+			"delay": 1.3
+		},
+		{
+			"id": 28,
+			"angle": 270,
+			"length": 116,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.08,
+			"grow_steps": 12,
+			"delay": 1.35
+		},
+		{
+			"id": 29,
+			"angle": 280,
+			"length": 120,
+			"width": 27,
+			"color": "#FFB300",
+			"shade": 0.12,
+			"grow_steps": 12,
+			"delay": 1.4
+		},
+		{
+			"id": 30,
+			"angle": 290,
+			"length": 119,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.16,
+			"grow_steps": 12,
+			"delay": 1.45
+		},
+		{
+			"id": 31,
+			"angle": 300,
+			"length": 121,
+			"width": 28,
+			"color": "#FFC107",
+			"shade": 0.20,
+			"grow_steps": 12,
+			"delay": 1.5
+		},
+		{
+			"id": 32,
+			"angle": 310,
+			"length": 117,
+			"width": 26,
+			"color": "#FFB300",
+			"shade": 0.24,
+			"grow_steps": 12,
+			"delay": 1.55
+		},
+		{
+			"id": 33,
+			"angle": 320,
+			"length": 120,
+			"width": 27,
+			"color": "#FFD54F",
+			"shade": 0.28,
+			"grow_steps": 12,
+			"delay": 1.6
+		},
+		{
+			"id": 34,
+			"angle": 330,
+			"length": 118,
+			"width": 26,
+			"color": "#FFC107",
+			"shade": 0.32,
+			"grow_steps": 12,
+			"delay": 1.65
+		},
+		{
+			"id": 35,
+			"angle": 340,
+			"length": 122,
+			"width": 28,
+			"color": "#FFB300",
+			"shade": 0.36,
+			"grow_steps": 12,
+			"delay": 1.7
+		},
+		{
+			"id": 36,
+			"angle": 350,
+			"length": 116,
+			"width": 26,
+			"color": "#FFD54F",
+			"shade": 0.40,
+			"grow_steps": 12,
+			"delay": 1.75
+		}
+	]
+}
